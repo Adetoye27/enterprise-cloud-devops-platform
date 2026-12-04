@@ -23,4 +23,4 @@ security, governance, and release management.
 - Python
 - Docker
 - Checkov
-- Trivy
+- TrivyTesting enterprise governance controls
