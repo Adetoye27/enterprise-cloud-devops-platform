@@ -1,0 +1,17 @@
+# Default repository owner
+* @Adetoye27
+
+# Infrastructure ownership
+/infrastructure/ @Adetoye27
+
+# CI/CD pipeline ownership
+/.github/workflows/ @Adetoye27
+
+# Security policy ownership
+/policies/ @Adetoye27
+
+# Azure DevOps ownership
+/azure-devops/ @Adetoye27
+
+# Protect the CODEOWNERS file
+/.github/CODEOWNERS @Adetoye27
